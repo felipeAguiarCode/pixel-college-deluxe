@@ -12,17 +12,11 @@ Pixel-art college football with quick matches, championships, and a coaching car
 
 [Play online](https://felipeaguiarcode.github.io/pixel-college-deluxe/) · [Game modes](#game-modes) · [Controls](#controls) · [Saved progress](#saved-progress)
 
-## 🏈 Your first game
+## 🏈 Play Now
 
-**1.** [Play online](https://felipeaguiarcode.github.io/pixel-college-deluxe/) or open [`index.html`](index.html) offline. If you received a ZIP, extract the whole folder first and keep `assets/` and `.store/` next to the file.
-
-**2.** The game opens in English. To switch the in-game menus, go to **Settings → Language → Português (Brasil)**.
-
-**3.** Open **Quick Play**. Pick your team on the left and the opponent on the right. Each side has its own dice button for a random pick.
-
-**4.** Choose **Rookie**, **College**, or **All-star**, and set quarters to **1, 2, or 3 minutes**. Weather defaults to **Random**. To learn the controls, try **Rookie**, one-minute quarters, and **Clear** weather.
-
-**5.** Select **Play**. Press **Space** or tap the screen to skip the ESPX TV intro.
+<a href="https://felipeaguiarcode.github.io/pixel-college-deluxe/">
+  <img src="assets/docs/play-now.png" width="264" alt="Play Pixel College Deluxe now">
+</a>
 
 ## 📸 Screenshots
 
