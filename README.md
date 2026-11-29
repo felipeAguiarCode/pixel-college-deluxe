@@ -4,13 +4,13 @@
 
 # PIXEL COLLEGE DELUXE
 
+https://github.com/user-attachments/assets/b7851553-7f92-4090-a07a-20ad70416580
+
 **English** · [Português (Brasil)](README.pt-BR.md)
 
 Pixel-art college football with quick matches, championships, and a coaching career. Pick from 138 FBS programs, read the defense before the snap, and see big plays get the **ESPX TV** treatment.
 
 [Play online](https://felipeaguiarcode.github.io/pixel-college-deluxe/) · [Game modes](#game-modes) · [Controls](#controls) · [Saved progress](#saved-progress)
-
-![Colorado vs. Utah in the snow, with passing routes drawn near the end zone](.store/screenshots/08-neve-colorado-utah-qb-no-pocket.png)
 
 ## 🏈 Your first game
 
@@ -24,24 +24,24 @@ Pixel-art college football with quick matches, championships, and a coaching car
 
 **5.** Select **Play**. Press **Space** or tap the screen to skip the ESPX TV intro.
 
-<a name="game-modes"></a>
-
 ## 📸 Screenshots
 
 <table>
   <tr>
-    <td><img src=".store/screenshots/19-storm-florida-miami-pass.png" alt="Florida vs. Miami, with a pass in the air during a storm" width="440"></td>
-    <td><img src=".store/screenshots/20-wind-texas-oklahoma-kick.png" alt="Texas vs. Oklahoma, with an extra-point attempt in strong wind" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-06-golden-drizzle-clemson-floridastate-high-005875ms.png" alt="Clemson vs. Florida State near the end zone after a high pass in golden-hour drizzle" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-12-night-storm-utah-byu-bullet-004083ms.png" alt="Utah vs. BYU, with a contested catch timing meter in a night thunderstorm" width="440"></td>
   </tr>
   <tr>
-    <td><img src=".store/screenshots/05-neve-michigan-michigan-state-handoff.png" alt="Michigan vs. Michigan State, with a handoff in the snow" width="440"></td>
-    <td><img src=".store/screenshots/22-rain-oregon-washington-return.png" alt="Oregon vs. Washington, with a kickoff return in the rain" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-03-day-rain-oregon-washington-rush-003917ms.png" alt="Oregon vs. Washington, with a spin move prompt on a sweep in the rain" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-08-ice-flurries-pennstate-michiganstate-rush-005750ms.png" alt="Penn State vs. Michigan State, with a stiff-arm timing challenge amid ice flurries" width="440"></td>
   </tr>
   <tr>
-    <td><img src=".store/screenshots/21-snow-ohio-state-michigan-pursuit.png" alt="Ohio State vs. Michigan, with defenders chasing a runner in the snow" width="440"></td>
-    <td><img src=".store/screenshots/11-qte-miami-florida-defesa-do-passe.png" alt="Miami vs. Florida, with a quick-time event to defend a pass" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-qte-attack-defense-weather-montage-007000ms.png" alt="Alabama's run stop against Auburn, with a perfect tackle highlighted in strong wind" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-01-clear-texas-oklahoma-touch-003667ms.png" alt="Texas vs. Oklahoma, with a touch pass in the air on a clear day" width="440"></td>
   </tr>
 </table>
+
+<a name="game-modes"></a>
 
 ## 🏆 Game modes
 

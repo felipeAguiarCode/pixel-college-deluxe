@@ -10,8 +10,6 @@ Futebol americano universitário em pixel art, com partidas rápidas, campeonato
 
 [Jogar online](https://felipeaguiarcode.github.io/pixel-college-deluxe/) · [Modos de jogo](#modos-de-jogo) · [Controles](#controles) · [Salvamento](#salvamento)
 
-![Colorado contra Utah na neve, com as rotas de passe desenhadas perto da end zone](.store/screenshots/08-neve-colorado-utah-qb-no-pocket.png)
-
 ## 🏈 Sua primeira partida
 
 **1.** [Jogue online](https://felipeaguiarcode.github.io/pixel-college-deluxe/) ou abra [`index.html`](index.html) para jogar offline. Se recebeu o jogo compactado, extraia tudo primeiro e mantenha `assets/` e `.store/` ao lado do arquivo.
@@ -24,24 +22,24 @@ Futebol americano universitário em pixel art, com partidas rápidas, campeonato
 
 **5.** Selecione **Play / Jogar**. Pule a abertura da ESPX TV com **Espaço** ou um toque na tela.
 
-<a name="modos-de-jogo"></a>
-
 ## 📸 Capturas de tela
 
 <table>
   <tr>
-    <td><img src=".store/screenshots/19-storm-florida-miami-pass.png" alt="Florida contra Miami, com um passe no ar durante um temporal" width="440"></td>
-    <td><img src=".store/screenshots/20-wind-texas-oklahoma-kick.png" alt="Texas contra Oklahoma, com uma tentativa de ponto extra sob vento forte" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-06-golden-drizzle-clemson-floridastate-high-005875ms.png" alt="Clemson contra Florida State perto da end zone após um passe alto em golden hour com chuva fina" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-12-night-storm-utah-byu-bullet-004083ms.png" alt="Utah contra BYU, com a barra de precisão de uma recepção disputada em uma tempestade noturna" width="440"></td>
   </tr>
   <tr>
-    <td><img src=".store/screenshots/05-neve-michigan-michigan-state-handoff.png" alt="Michigan contra Michigan State, com um handoff na neve" width="440"></td>
-    <td><img src=".store/screenshots/22-rain-oregon-washington-return.png" alt="Oregon contra Washington, com um retorno de kickoff na chuva" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-03-day-rain-oregon-washington-rush-003917ms.png" alt="Oregon contra Washington, com o comando de giro durante uma corrida pela lateral na chuva" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-08-ice-flurries-pennstate-michiganstate-rush-005750ms.png" alt="Penn State contra Michigan State, com um QTE de stiff arm sob flocos de gelo" width="440"></td>
   </tr>
   <tr>
-    <td><img src=".store/screenshots/21-snow-ohio-state-michigan-pursuit.png" alt="Ohio State contra Michigan, com a defesa perseguindo o corredor na neve" width="440"></td>
-    <td><img src=".store/screenshots/11-qte-miami-florida-defesa-do-passe.png" alt="Miami contra Florida, com um quick-time event para defender o passe" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-qte-attack-defense-weather-montage-007000ms.png" alt="Alabama para a corrida de Auburn com um tackle perfeito em vento forte" width="440"></td>
+    <td><img src=".store/screenshots/video-frame-weather-01-clear-texas-oklahoma-touch-003667ms.png" alt="Texas contra Oklahoma, com um passe Touch no ar em tempo limpo" width="440"></td>
   </tr>
 </table>
+
+<a name="modos-de-jogo"></a>
 
 ## 🏆 Modos de jogo
 
